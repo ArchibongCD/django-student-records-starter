@@ -1,0 +1,107 @@
+body{
+    background: #d9e9ee;
+    font-family: sans-serif;
+    color: #170827;
+    letter-spacing: 0.64px;
+    font-size: 1.3rem;
+    transition: all 1s ease-in-out;
+    margin: 20px;
+}
+
+.top_nav{
+    padding: 10px;
+    margin: 20px auto;
+    background: #6217b7;
+    color: #d9e9ee;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    border-radius: 10px;
+}
+
+.top_nav a:link, .top_nav a:visited {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.top_nav a:hover, .top_nav a:active, .bottom_text a:hover, .bottom_text a:active {
+    text-decoration: underline;
+}
+
+.heading{
+    text-align: center;
+    color: #6217b7;
+}
+
+.bottom_text a{
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #6217b7;
+}
+
+.student_wrapper_card{
+    height: auto;
+    width: 60%;
+    background: #6217b7;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px #79737e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+.student_wrapper_card .student_ul{
+    color: #ffffff;
+    list-style: none;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.student_wrapper_card ul li{
+    width: 100%;
+    cursor: pointer;
+    background: #170827;
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.student_wrapper_card ul li:hover .student_wrapper_card ul li a{
+    background: #ffffff;
+    color: #6217b7;
+}
+
+.student_wrapper_card ul li a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.student_details_card{
+    height: auto;
+    width: 60%;
+    background: #6217b7;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px #79737e;
+    padding: 10px;
+    color: #ffffff;
+}
+
+.all_student_link a{
+    font-weight: bold;
+    font-size: 1.8rem;
+    color: #6217b7;
+    text-decoration: none;
+
+}
+
+.all_student_link a:hover{
+    text-decoration: underline;
+}

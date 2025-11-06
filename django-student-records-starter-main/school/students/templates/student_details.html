@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Details about {{ mystudent_data.first_name }} {{ mystudent_data.last_name }}
+{% endblock %}
+
+
+{% block content %}
+<div class="student_details_card">
+  <h1>{{ mystudent_data.first_name }} {{ mystudent_data.last_name }}</h1>
+  
+  <p>Email: {{ mystudent_data.email }}</p>
+  <p>Department: {{ mystudent_data.department }}</p>
+  <p>Student since: {{ mystudent_data.date_created }}</p>
+</div>
+  <p class="all_student_link">Back to <a href="/students">All Students List</a></p>
+  
+{% endblock %}

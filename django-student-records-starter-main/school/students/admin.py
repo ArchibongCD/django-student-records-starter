@@ -1,0 +1,10 @@
+from django.contrib import admin
+from .models import Student
+
+#Admin username & password: Ubmanful 123 
+
+# Register your models here.
+class StudentAdmin(admin.ModelAdmin):
+    list_display = ("first_name", "last_name", "email", "department", "date_created")
+
+admin.site.register(Student, StudentAdmin)
